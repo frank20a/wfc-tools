@@ -1,0 +1,35 @@
+# Ignore CMake build files
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+build/
+install/
+Testing/
+CTestTestfile.cmake
+*.user
+*.dir
+*.o
+*.obj
+*.log
+*.pch
+*.sln
+*.vcxproj*
+*.ninja
+compile_commands.json
+
+# Ignore editor and OS specific files
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Ignore binary files
+*.exe
+wsl-tools-example
+*.dll
+*.so
+
+# Ignore temp scripts
+CompileAndRun.sh
